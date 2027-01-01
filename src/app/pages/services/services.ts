@@ -14,10 +14,11 @@ import { Contact } from '../../core/services/contact';
 import { Seo } from '../../core/services/seo';
 import { PageHero } from '../../shared/components/page-hero/page-hero';
 import { ServiceCard } from '../../shared/components/service-card/service-card';
+import { WhatsappIcon } from '../../shared/components/whatsapp-icon/whatsapp-icon';
 
 @Component({
   selector: 'app-services',
-  imports: [RouterLink, MatIconModule, PageHero, ServiceCard],
+  imports: [RouterLink, MatIconModule, PageHero, ServiceCard, WhatsappIcon],
   templateUrl: './services.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

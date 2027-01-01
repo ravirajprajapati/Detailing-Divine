@@ -11,10 +11,11 @@ import { Seo } from '../../core/services/seo';
 import { PageHero } from '../../shared/components/page-hero/page-hero';
 import { SectionHeading } from '../../shared/components/section-heading/section-heading';
 import { ServiceCard } from '../../shared/components/service-card/service-card';
+import { WhatsappIcon } from '../../shared/components/whatsapp-icon/whatsapp-icon';
 
 @Component({
   selector: 'app-about',
-  imports: [RouterLink, MatIconModule, PageHero, SectionHeading, ServiceCard],
+  imports: [RouterLink, MatIconModule, PageHero, SectionHeading, ServiceCard, WhatsappIcon],
   templateUrl: './about.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

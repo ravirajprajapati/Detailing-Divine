@@ -82,6 +82,139 @@
   animation: lightboxFade 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* Codrops "Mimas" inspired skewed curtain button hover effect */
+.btn-mimas {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    color 0.35s cubic-bezier(0.3, 1, 0.8, 1),
+    border-color 0.35s cubic-bezier(0.3, 1, 0.8, 1),
+    background-color 0.35s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-mimas::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -12%;
+  width: 124%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  transition: transform 0.42s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.btn-mimas > * {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-mimas .btn-mimas-accent {
+  transition: color 0.35s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+/* Primary Yellow button on dark surfaces: yellow curtain sweeps right to reveal dark + yellow border */
+.btn-mimas-yellow {
+  background-color: #101317;
+  color: #17191C;
+  border: 1px solid #FFC400;
+}
+
+.btn-mimas-yellow::before {
+  background-color: #FFC400;
+  transform: translate3d(0, 0, 0) skew(30deg);
+}
+
+.btn-mimas-yellow:hover:not(:disabled) {
+  color: #FFC400;
+}
+
+.btn-mimas-yellow:hover:not(:disabled)::before {
+  transform: translate3d(100%, 0, 0) skew(30deg);
+}
+
+/* Primary Dark button on light surfaces: charcoal curtain sweeps right to reveal brand yellow */
+.btn-mimas-dark {
+  background-color: #FFC400;
+  color: #FFFFFF;
+  border: 1px solid #17191C;
+}
+
+.btn-mimas-dark::before {
+  background-color: #17191C;
+  transform: translate3d(0, 0, 0) skew(30deg);
+}
+
+.btn-mimas-dark .btn-mimas-accent {
+  color: #FFC400;
+}
+
+.btn-mimas-dark:hover:not(:disabled) {
+  color: #17191C;
+  border-color: #FFC400;
+}
+
+.btn-mimas-dark:hover:not(:disabled) .btn-mimas-accent {
+  color: #17191C;
+}
+
+.btn-mimas-dark:hover:not(:disabled)::before {
+  transform: translate3d(100%, 0, 0) skew(30deg);
+}
+
+/* Secondary Outline button on light surfaces: charcoal curtain sweeps in from left */
+.btn-mimas-outline {
+  background-color: #FFFFFF;
+  color: #17191C;
+}
+
+.btn-mimas-outline::before {
+  background-color: #17191C;
+  transform: translate3d(-100%, 0, 0) skew(30deg);
+}
+
+.btn-mimas-outline:hover:not(:disabled) {
+  color: #FFFFFF;
+  border-color: #17191C;
+}
+
+.btn-mimas-outline:hover:not(:disabled) .btn-mimas-accent {
+  color: #FFC400;
+}
+
+.btn-mimas-outline:hover:not(:disabled)::before {
+  transform: translate3d(0, 0, 0) skew(30deg);
+}
+
+/* Secondary Outline button on dark surfaces: yellow curtain sweeps in from left */
+.btn-mimas-outline-dark {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #FFFFFF;
+}
+
+.btn-mimas-outline-dark::before {
+  background-color: #FFC400;
+  transform: translate3d(-100%, 0, 0) skew(30deg);
+}
+
+.btn-mimas-outline-dark .btn-mimas-accent {
+  color: #FFC400;
+}
+
+.btn-mimas-outline-dark:hover:not(:disabled) {
+  color: #17191C;
+  border-color: #FFC400;
+}
+
+.btn-mimas-outline-dark:hover:not(:disabled) .btn-mimas-accent {
+  color: #17191C;
+}
+
+.btn-mimas-outline-dark:hover:not(:disabled)::before {
+  transform: translate3d(0, 0, 0) skew(30deg);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -89,6 +222,9 @@
   .animate-fade-up,
   .animate-lightbox {
     animation: none !important;
+  }
+  .btn-mimas::before {
+    transition: none !important;
   }
   *,
   *::before,

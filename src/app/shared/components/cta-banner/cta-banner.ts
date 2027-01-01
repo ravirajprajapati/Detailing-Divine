@@ -2,10 +2,11 @@ import { ChangeDetectionStrategy, Component, inject, input } from '@angular/core
 import { MatIconModule } from '@angular/material/icon';
 import { BUSINESS_INFO } from '../../../core/config/business-info';
 import { Contact } from '../../../core/services/contact';
+import { WhatsappIcon } from '../whatsapp-icon/whatsapp-icon';
 
 @Component({
   selector: 'app-cta-banner',
-  imports: [MatIconModule],
+  imports: [MatIconModule, WhatsappIcon],
   template: `
     <section class="relative overflow-hidden bg-[#101317] text-white">
       <img
@@ -41,7 +42,7 @@ import { Contact } from '../../../core/services/contact';
           <div class="pt-2 flex flex-col sm:flex-row gap-3.5">
             <a
               [href]="business.phoneHref"
-              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              class="btn-mimas btn-mimas-yellow inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg text-sm font-semibold whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">call</mat-icon>
               <span>Call Now</span>
@@ -51,9 +52,9 @@ import { Contact } from '../../../core/services/contact';
               [href]="whatsappHref"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg border border-white/30 bg-white/5 text-white text-sm font-semibold hover:bg-white/15 transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+              class="btn-mimas btn-mimas-outline-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg border border-white/30 text-sm font-semibold whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
             >
-              <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">chat</mat-icon>
+              <app-whatsapp-icon [size]="18" class="btn-mimas-accent" />
               <span>WhatsApp Us</span>
             </a>
           </div>

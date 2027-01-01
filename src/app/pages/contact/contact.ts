@@ -18,10 +18,11 @@ import { PageHero } from '../../shared/components/page-hero/page-hero';
 import { SectionHeading } from '../../shared/components/section-heading/section-heading';
 import { ContactForm } from '../../shared/components/contact-form/contact-form';
 import { CtaBanner } from '../../shared/components/cta-banner/cta-banner';
+import { WhatsappIcon } from '../../shared/components/whatsapp-icon/whatsapp-icon';
 
 @Component({
   selector: 'app-contact',
-  imports: [MatIconModule, PageHero, SectionHeading, ContactForm, CtaBanner],
+  imports: [MatIconModule, PageHero, SectionHeading, ContactForm, CtaBanner, WhatsappIcon],
   templateUrl: './contact.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

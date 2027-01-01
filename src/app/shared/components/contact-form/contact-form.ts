@@ -17,12 +17,13 @@ import {
   SERVICE_DROPDOWN_OPTIONS,
 } from '../../../core/config/business-info';
 import { Contact, EnquiryResult } from '../../../core/services/contact';
+import { WhatsappIcon } from '../whatsapp-icon/whatsapp-icon';
 
 const MOBILE_PATTERN = /^[+]?[0-9\s-]{10,16}$/;
 
 @Component({
   selector: 'app-contact-form',
-  imports: [ReactiveFormsModule, MatIconModule],
+  imports: [ReactiveFormsModule, MatIconModule, WhatsappIcon],
   templateUrl: './contact-form.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

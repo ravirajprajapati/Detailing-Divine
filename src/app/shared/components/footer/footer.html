@@ -68,9 +68,12 @@
           [href]="whatsappHref"
           target="_blank"
           rel="noopener noreferrer"
-          class="flex items-start gap-3 text-sm text-[#D1D4D9] hover:text-[#FFC400] transition-colors duration-200"
+          class="group flex items-start gap-3 text-sm text-[#D1D4D9] hover:text-[#FFC400] transition-colors duration-200"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400] shrink-0 mt-0.5" aria-hidden="true">chat</mat-icon>
+          <app-whatsapp-icon
+            [size]="18"
+            class="text-white group-hover:text-[#FFC400] transition-colors duration-200 shrink-0 mt-0.5"
+          />
           <span>WhatsApp Enquiry</span>
         </a>
 
@@ -99,14 +102,20 @@
           <span>{{ business.instagramHandle }}</span>
         </a>
 
-        <div class="flex items-start gap-3 text-sm text-[#A7ABB2]">
+        <a
+          [href]="business.mapsSearchUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open Detailing Divine Gota address in Google Maps"
+          class="flex items-start gap-3 text-sm text-[#A7ABB2] hover:text-[#FFC400] transition-colors duration-200"
+        >
           <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400] shrink-0 mt-0.5" aria-hidden="true">location_on</mat-icon>
           <address class="not-italic leading-relaxed">
             {{ business.addressLine1 }},<br />
             {{ business.addressLine2 }},<br />
             {{ business.cityStatePin }}
           </address>
-        </div>
+        </a>
       </div>
     </div>
 

@@ -11,6 +11,7 @@ import { MatIconModule } from '@angular/material/icon';
 import { filter } from 'rxjs';
 import { BUSINESS_INFO } from '../../../core/config/business-info';
 import { BrandLogo } from '../brand-logo/brand-logo';
+import { WhatsappIcon } from '../whatsapp-icon/whatsapp-icon';
 
 interface NavLink {
   readonly label: string;
@@ -20,7 +21,7 @@ interface NavLink {
 
 @Component({
   selector: 'app-header',
-  imports: [RouterLink, RouterLinkActive, MatIconModule, BrandLogo],
+  imports: [RouterLink, RouterLinkActive, MatIconModule, BrandLogo, WhatsappIcon],
   templateUrl: './header.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {

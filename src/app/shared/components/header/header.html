@@ -45,9 +45,9 @@
     <div class="flex items-center gap-3 shrink-0">
       <a
         [href]="business.phoneHref"
-        class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#FFC400] text-[#17191C] text-xs font-semibold tracking-wide hover:bg-[#FFD033] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        class="btn-mimas btn-mimas-yellow hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-xs font-semibold tracking-wide whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
       >
-        <mat-icon class="!text-[16px] !w-4 !h-4 text-[#17191C]" aria-hidden="true">call</mat-icon>
+        <mat-icon class="!text-[16px] !w-4 !h-4" aria-hidden="true">call</mat-icon>
         <span>Call Now</span>
       </a>
 
@@ -108,9 +108,9 @@
         <a
           [href]="business.phoneHref"
           (click)="closeMenu()"
-          class="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors"
+          class="btn-mimas btn-mimas-yellow inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg text-sm font-semibold"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#17191C]" aria-hidden="true">call</mat-icon>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">call</mat-icon>
           <span>Call Now · {{ business.phoneDisplay }}</span>
         </a>
         <a
@@ -118,9 +118,9 @@
           target="_blank"
           rel="noopener noreferrer"
           (click)="closeMenu()"
-          class="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg border border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors"
+          class="btn-mimas btn-mimas-outline-dark inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg border border-white/20 text-sm font-semibold"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">chat</mat-icon>
+          <app-whatsapp-icon [size]="18" class="btn-mimas-accent" />
           <span>WhatsApp Us</span>
         </a>
       </div>

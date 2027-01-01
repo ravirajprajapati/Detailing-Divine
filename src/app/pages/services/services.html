@@ -38,7 +38,7 @@
         <a
           routerLink="/contact"
           [queryParams]="{ service: 'General Enquiry' }"
-          class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors whitespace-nowrap"
+          class="btn-mimas btn-mimas-yellow inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg text-sm font-semibold whitespace-nowrap"
         >
           <span>Contact Our Team</span>
           <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">arrow_forward</mat-icon>
@@ -48,9 +48,9 @@
           [href]="whatsappHref"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg border border-white/25 text-white text-sm font-semibold hover:bg-white/10 transition-colors whitespace-nowrap"
+          class="btn-mimas btn-mimas-outline-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg border border-white/25 text-sm font-semibold whitespace-nowrap"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">chat</mat-icon>
+          <app-whatsapp-icon [size]="18" class="btn-mimas-accent" />
           <span>WhatsApp Us</span>
         </a>
       </div>

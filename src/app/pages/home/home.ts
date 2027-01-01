@@ -12,10 +12,11 @@ import { Seo } from '../../core/services/seo';
 import { SectionHeading } from '../../shared/components/section-heading/section-heading';
 import { ServiceCard } from '../../shared/components/service-card/service-card';
 import { CtaBanner } from '../../shared/components/cta-banner/cta-banner';
+import { WhatsappIcon } from '../../shared/components/whatsapp-icon/whatsapp-icon';
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink, MatIconModule, SectionHeading, ServiceCard, CtaBanner],
+  imports: [RouterLink, MatIconModule, SectionHeading, ServiceCard, CtaBanner, WhatsappIcon],
   templateUrl: './home.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

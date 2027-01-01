@@ -3,10 +3,11 @@ import { RouterLink } from '@angular/router';
 import { MatIconModule } from '@angular/material/icon';
 import { DetailingService } from '../../../core/models/service.model';
 import { Contact } from '../../../core/services/contact';
+import { WhatsappIcon } from '../whatsapp-icon/whatsapp-icon';
 
 @Component({
   selector: 'app-service-card',
-  imports: [RouterLink, MatIconModule],
+  imports: [RouterLink, MatIconModule, WhatsappIcon],
   templateUrl: './service-card.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

@@ -20,19 +20,19 @@
         <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
           <a
             routerLink="/services"
-            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#17191C] text-white text-sm font-semibold hover:bg-[#101317] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+            class="btn-mimas btn-mimas-dark inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg text-sm font-semibold whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
           >
             <span>Explore Services</span>
-            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">arrow_forward</mat-icon>
+            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] btn-mimas-accent" aria-hidden="true">arrow_forward</mat-icon>
           </a>
 
           <a
             [href]="whatsappHref"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-[#E8E9EB] bg-white text-[#17191C] text-sm font-semibold hover:border-[#17191C] hover:bg-[#F5F6F7] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+            class="btn-mimas btn-mimas-outline inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-[#E8E9EB] text-sm font-semibold whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
           >
-            <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">chat</mat-icon>
+            <app-whatsapp-icon [size]="18" class="btn-mimas-accent" />
             <span>WhatsApp Us</span>
           </a>
         </div>
@@ -105,10 +105,10 @@
         <div class="pt-2">
           <a
             routerLink="/about"
-            class="group inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-[#17191C] text-[#17191C] text-sm font-semibold hover:bg-[#17191C] hover:text-white transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+            class="btn-mimas btn-mimas-outline inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-[#17191C] text-sm font-semibold whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
           >
             <span>About Detailing Divine</span>
-            <mat-icon class="!text-[17px] !w-[17px] !h-[17px] text-[#17191C] group-hover:text-[#FFC400] transition-colors" aria-hidden="true">arrow_forward</mat-icon>
+            <mat-icon class="!text-[17px] !w-[17px] !h-[17px] btn-mimas-accent" aria-hidden="true">arrow_forward</mat-icon>
           </a>
         </div>
       </div>
@@ -148,10 +148,10 @@
 
       <a
         routerLink="/services"
-        class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#17191C] text-white text-xs font-semibold tracking-wide hover:bg-[#101317] transition-colors whitespace-nowrap shrink-0"
+        class="btn-mimas btn-mimas-dark inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg text-xs font-semibold tracking-wide whitespace-nowrap shrink-0"
       >
         <span>View All Services</span>
-        <mat-icon class="!text-[16px] !w-4 !h-4 text-[#FFC400]" aria-hidden="true">arrow_forward</mat-icon>
+        <mat-icon class="!text-[16px] !w-4 !h-4 btn-mimas-accent" aria-hidden="true">arrow_forward</mat-icon>
       </a>
     </div>
   </div>
@@ -202,10 +202,10 @@
 
       <a
         routerLink="/gallery"
-        class="group inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-[#17191C] text-[#17191C] text-xs font-semibold tracking-wide hover:bg-[#17191C] hover:text-white transition-colors self-start md:self-auto whitespace-nowrap shrink-0"
+        class="btn-mimas btn-mimas-outline inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-[#17191C] text-xs font-semibold tracking-wide self-start md:self-auto whitespace-nowrap shrink-0"
       >
         <span>Explore Gallery</span>
-        <mat-icon class="!text-[16px] !w-4 !h-4 text-[#17191C] group-hover:text-[#FFC400] transition-colors" aria-hidden="true">arrow_forward</mat-icon>
+        <mat-icon class="!text-[16px] !w-4 !h-4 btn-mimas-accent" aria-hidden="true">arrow_forward</mat-icon>
       </a>
     </div>
 

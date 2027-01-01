@@ -141,7 +141,7 @@
       <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3">
         <a
           routerLink="/contact"
-          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          class="btn-mimas btn-mimas-yellow inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg text-sm font-semibold whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           <span>Get in Touch</span>
           <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">arrow_forward</mat-icon>
@@ -151,9 +151,9 @@
           [href]="whatsappHref"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-white/25 bg-white/5 text-white text-sm font-semibold hover:bg-white/15 transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+          class="btn-mimas btn-mimas-outline-dark inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-white/25 text-sm font-semibold whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">chat</mat-icon>
+          <app-whatsapp-icon [size]="18" class="btn-mimas-accent" />
           <span>WhatsApp Us</span>
         </a>
 
@@ -161,9 +161,9 @@
           [href]="business.mapsDirectionsUrl"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-white/25 bg-white/5 text-white text-sm font-semibold hover:bg-white/15 transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+          class="btn-mimas btn-mimas-outline-dark inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-white/25 text-sm font-semibold whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">directions</mat-icon>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] btn-mimas-accent" aria-hidden="true">directions</mat-icon>
           <span>Get Directions</span>
         </a>
       </div>

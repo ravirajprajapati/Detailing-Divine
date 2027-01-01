@@ -33,17 +33,17 @@
           [href]="result.whatsappUrl"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors"
+          class="btn-mimas btn-mimas-yellow inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg text-sm font-semibold"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">chat</mat-icon>
+          <app-whatsapp-icon [size]="18" />
           <span>Open WhatsApp Chat</span>
         </a>
         <button
           type="button"
           (click)="resetForm()"
-          class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-[#E8E9EB] bg-white text-[#17191C] text-sm font-semibold hover:bg-[#F5F6F7] transition-colors"
+          class="btn-mimas btn-mimas-outline inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-[#E8E9EB] text-sm font-semibold"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">refresh</mat-icon>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] btn-mimas-accent" aria-hidden="true">refresh</mat-icon>
           <span>New Enquiry</span>
         </button>
       </div>
@@ -181,13 +181,13 @@
         <button
           type="submit"
           [disabled]="submitting()"
-          class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#17191C] text-white text-sm font-semibold hover:bg-[#101317] disabled:opacity-60 transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+          class="btn-mimas btn-mimas-dark inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg text-sm font-semibold disabled:opacity-60 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
         >
           @if (submitting()) {
-            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] animate-spin text-[#FFC400]" aria-hidden="true">progress_activity</mat-icon>
+            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] animate-spin btn-mimas-accent" aria-hidden="true">progress_activity</mat-icon>
             <span>Preparing Enquiry...</span>
           } @else {
-            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">send</mat-icon>
+            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] btn-mimas-accent" aria-hidden="true">send</mat-icon>
             <span>Send Enquiry</span>
           }
         </button>

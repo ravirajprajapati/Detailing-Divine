@@ -5,10 +5,11 @@ import { BUSINESS_INFO } from '../../../core/config/business-info';
 import { DETAILING_SERVICES } from '../../../core/data/services.data';
 import { Contact } from '../../../core/services/contact';
 import { BrandLogo } from '../brand-logo/brand-logo';
+import { WhatsappIcon } from '../whatsapp-icon/whatsapp-icon';
 
 @Component({
   selector: 'app-footer',
-  imports: [RouterLink, MatIconModule, BrandLogo],
+  imports: [RouterLink, MatIconModule, BrandLogo, WhatsappIcon],
   templateUrl: './footer.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

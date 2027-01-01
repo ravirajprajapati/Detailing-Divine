@@ -91,9 +91,9 @@
           <a
             routerLink="/contact"
             [queryParams]="{ service: service().dropdownValue }"
-            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#17191C] text-white text-xs font-semibold tracking-wide hover:bg-[#101317] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+            class="btn-mimas btn-mimas-dark inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg text-xs font-semibold tracking-wide whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
           >
-            <mat-icon class="!text-[16px] !w-4 !h-4 text-[#FFC400]" aria-hidden="true">mail</mat-icon>
+            <mat-icon class="!text-[16px] !w-4 !h-4 btn-mimas-accent" aria-hidden="true">mail</mat-icon>
             <span>{{ service().ctaLabel }}</span>
           </a>
 
@@ -101,9 +101,9 @@
             [href]="whatsappUrl()"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-[#E8E9EB] text-[#17191C] text-xs font-semibold tracking-wide hover:border-[#17191C] hover:bg-[#F5F6F7] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+            class="btn-mimas btn-mimas-outline inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-[#E8E9EB] text-xs font-semibold tracking-wide whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
           >
-            <mat-icon class="!text-[16px] !w-4 !h-4" aria-hidden="true">chat</mat-icon>
+            <app-whatsapp-icon [size]="16" class="btn-mimas-accent" />
             <span>WhatsApp</span>
           </a>
         </div>
