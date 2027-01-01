@@ -18,12 +18,15 @@
           role="tab"
           [attr.aria-selected]="activeCategory() === category"
           (click)="selectCategory(category)"
-          class="px-4 py-2.5 rounded-lg text-xs sm:text-sm font-medium transition-all duration-200 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
-          [class.bg-[#17191C]]="activeCategory() === category"
+          class="px-4 py-2.5 rounded-lg text-xs sm:text-sm font-medium border-b-2 transition-all duration-200 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+          [class.bg-[#101317]]="activeCategory() === category"
           [class.text-white]="activeCategory() === category"
+          [class.border-[#FFC400]]="activeCategory() === category"
           [class.bg-[#F5F6F7]]="activeCategory() !== category"
           [class.text-[#73777E]]="activeCategory() !== category"
+          [class.border-transparent]="activeCategory() !== category"
           [class.hover:text-[#17191C]]="activeCategory() !== category"
+          [class.hover:bg-[#E8E9EB]]="activeCategory() !== category"
         >
           {{ category }}
         </button>

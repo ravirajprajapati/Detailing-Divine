@@ -66,9 +66,11 @@
             <span class="font-display text-sm font-semibold text-[#17191C] tabular-nums">
               {{ pillar.number }}
             </span>
-            <mat-icon class="!text-[24px] !w-6 !h-6 text-[#FFC400]" aria-hidden="true">
-              {{ pillar.icon }}
-            </mat-icon>
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-[#101317] text-[#FFC400] shrink-0">
+              <mat-icon class="!text-[22px] !w-[22px] !h-[22px]" aria-hidden="true">
+                {{ pillar.icon }}
+              </mat-icon>
+            </span>
           </div>
           <div class="space-y-2.5">
             <h3 class="font-display text-2xl font-semibold text-[#17191C]">
@@ -114,21 +116,22 @@
 <!-- Section 4: Visit Our Branch -->
 <section class="bg-[#F5F6F7]">
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
-    <div class="bg-white border border-[#E8E9EB] rounded-2xl p-8 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+    <div class="bg-[#101317] text-white rounded-2xl p-8 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
       <div class="lg:col-span-7 space-y-5">
         <app-section-heading
           eyebrow="Visit Our Branch"
           title="Find us in Gota, Ahmedabad."
+          surface="dark"
         />
 
-        <div class="space-y-3 pt-2 text-sm sm:text-base text-[#73777E]">
+        <div class="space-y-3 pt-2 text-sm sm:text-base text-[#D1D4D9]">
           <p class="flex items-start gap-3">
             <mat-icon class="!text-[20px] !w-5 !h-5 text-[#FFC400] shrink-0 mt-0.5" aria-hidden="true">location_on</mat-icon>
             <span>{{ business.fullAddress }}</span>
           </p>
           <p class="flex items-center gap-3">
             <mat-icon class="!text-[20px] !w-5 !h-5 text-[#FFC400] shrink-0" aria-hidden="true">call</mat-icon>
-            <a [href]="business.phoneHref" class="text-[#17191C] font-medium hover:underline tabular-nums">
+            <a [href]="business.phoneHref" class="text-white font-medium hover:text-[#FFC400] transition-colors tabular-nums">
               {{ business.phoneDisplay }}
             </a>
           </p>
@@ -138,19 +141,19 @@
       <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3">
         <a
           routerLink="/contact"
-          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#17191C] text-white text-sm font-semibold hover:bg-[#101317] transition-colors whitespace-nowrap"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           <span>Get in Touch</span>
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">arrow_forward</mat-icon>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">arrow_forward</mat-icon>
         </a>
 
         <a
           [href]="whatsappHref"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors whitespace-nowrap"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-white/25 bg-white/5 text-white text-sm font-semibold hover:bg-white/15 transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">chat</mat-icon>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">chat</mat-icon>
           <span>WhatsApp Us</span>
         </a>
 
@@ -158,9 +161,9 @@
           [href]="business.mapsDirectionsUrl"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-[#E8E9EB] bg-white text-[#17191C] text-sm font-semibold hover:border-[#17191C] transition-colors whitespace-nowrap"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-white/25 bg-white/5 text-white text-sm font-semibold hover:bg-white/15 transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">directions</mat-icon>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">directions</mat-icon>
           <span>Get Directions</span>
         </a>
       </div>

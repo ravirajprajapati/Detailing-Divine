@@ -3,24 +3,22 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 @Component({
   selector: 'app-brand-logo',
   template: `
-    <span class="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0">
+    <span class="inline-flex items-center gap-2.5 sm:gap-3 whitespace-nowrap shrink-0">
       <img
-        src="/assets/aistudio/detailing-devine-logo_384609b0.webp"
+        src="/assets/aistudio/detailing-devine-logo-transparent.webp"
         alt="Detailing Divine logo"
-        width="40"
-        height="40"
+        width="124"
+        height="78"
         decoding="async"
         referrerpolicy="no-referrer"
-        class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg object-contain bg-black shrink-0"
-        [class.ring-1]="surface() === 'dark'"
-        [class.ring-white/15]="surface() === 'dark'"
+        class="h-7 sm:h-8 w-auto object-contain shrink-0"
       />
       <span
         class="font-display text-[15px] sm:text-base font-bold tracking-[0.06em] uppercase"
         [class.text-white]="surface() === 'dark'"
         [class.text-[#17191C]]="surface() !== 'dark'"
       >
-        Detailing Divine
+        <span class="text-[#FFC400]">D</span>etailing <span class="text-[#FFC400]">D</span>ivine
       </span>
     </span>
   `,

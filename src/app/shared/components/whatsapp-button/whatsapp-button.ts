@@ -9,7 +9,7 @@ import { Contact } from '../../../core/services/contact';
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Detailing Divine on WhatsApp"
-      class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#17191C] text-white shadow-md hover:bg-[#FFC400] hover:text-[#17191C] transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+      class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#FFC400] text-[#17191C] shadow-lg ring-1 ring-[#101317]/15 hover:bg-[#FFD033] transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#17191C]"
     >
       <svg
         width="26"

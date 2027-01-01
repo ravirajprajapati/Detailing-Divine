@@ -1,8 +1,10 @@
 <header
-  class="w-full bg-white/95 backdrop-blur-md border-b transition-all duration-200"
-  [class.border-[#E8E9EB]]="!scrolled()"
-  [class.border-[#D5D8DC]]="scrolled()"
-  [class.shadow-sm]="scrolled()"
+  class="w-full backdrop-blur-md border-b transition-all duration-200"
+  [class.bg-[#101317]/95]="!scrolled()"
+  [class.bg-[#101317]]="scrolled()"
+  [class.border-white/10]="!scrolled()"
+  [class.border-white/15]="scrolled()"
+  [class.shadow-md]="scrolled()"
 >
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-8">
     <!-- Zone 1: Brand mark -->
@@ -12,7 +14,7 @@
       aria-label="Detailing Divine Home"
       class="inline-flex items-center whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFC400] rounded-lg"
     >
-      <app-brand-logo />
+      <app-brand-logo surface="dark" />
     </a>
 
     <!-- Zone 2: Desktop navigation -->
@@ -25,14 +27,14 @@
           [routerLinkActiveOptions]="{ exact: link.exact }"
           [attr.aria-current]="rla.isActive ? 'page' : null"
           class="relative py-2 text-sm border-b-2 transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFC400]"
-          [class.text-[#17191C]]="rla.isActive"
+          [class.text-white]="rla.isActive"
           [class.font-semibold]="rla.isActive"
           [class.border-[#FFC400]]="rla.isActive"
-          [class.text-[#73777E]]="!rla.isActive"
+          [class.text-white/80]="!rla.isActive"
           [class.font-medium]="!rla.isActive"
           [class.border-transparent]="!rla.isActive"
-          [class.hover:text-[#17191C]]="!rla.isActive"
-          [class.hover:border-[#E8E9EB]]="!rla.isActive"
+          [class.hover:text-[#FFC400]]="!rla.isActive"
+          [class.hover:border-white/20]="!rla.isActive"
         >
           {{ link.label }}
         </a>
@@ -43,9 +45,9 @@
     <div class="flex items-center gap-3 shrink-0">
       <a
         [href]="business.phoneHref"
-        class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#17191C] text-white text-xs font-semibold tracking-wide hover:bg-[#101317] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+        class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#FFC400] text-[#17191C] text-xs font-semibold tracking-wide hover:bg-[#FFD033] transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
       >
-        <mat-icon class="!text-[16px] !w-4 !h-4 text-[#FFC400]" aria-hidden="true">call</mat-icon>
+        <mat-icon class="!text-[16px] !w-4 !h-4 text-[#17191C]" aria-hidden="true">call</mat-icon>
         <span>Call Now</span>
       </a>
 
@@ -55,7 +57,7 @@
         [attr.aria-expanded]="menuOpen()"
         aria-controls="mobile-navigation"
         [attr.aria-label]="menuOpen() ? 'Close navigation menu' : 'Open navigation menu'"
-        class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-[#E8E9EB] text-[#17191C] hover:bg-[#F5F6F7] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+        class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-white/15 text-white hover:bg-white/10 transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
       >
         <mat-icon aria-hidden="true">{{ menuOpen() ? 'close' : 'menu' }}</mat-icon>
       </button>
@@ -66,7 +68,7 @@
   @if (menuOpen()) {
     <div
       id="mobile-navigation"
-      class="md:hidden bg-white border-t border-[#E8E9EB] px-4 pt-3 pb-6 shadow-md"
+      class="md:hidden bg-[#101317] border-t border-white/10 px-4 pt-3 pb-6 shadow-md"
     >
       <nav aria-label="Mobile navigation" class="flex flex-col gap-1">
         @for (link of navLinks; track link.path) {
@@ -78,13 +80,13 @@
             [routerLinkActiveOptions]="{ exact: link.exact }"
             [attr.aria-current]="mRla.isActive ? 'page' : null"
             class="flex items-center justify-between px-3 py-3.5 rounded-lg text-base transition-colors"
-            [class.bg-[#F5F6F7]]="mRla.isActive"
-            [class.text-[#17191C]]="mRla.isActive"
+            [class.bg-white/10]="mRla.isActive"
+            [class.text-white]="mRla.isActive"
             [class.font-semibold]="mRla.isActive"
-            [class.text-[#73777E]]="!mRla.isActive"
+            [class.text-white/80]="!mRla.isActive"
             [class.font-medium]="!mRla.isActive"
-            [class.hover:text-[#17191C]]="!mRla.isActive"
-            [class.hover:bg-[#F5F6F7]]="!mRla.isActive"
+            [class.hover:text-[#FFC400]]="!mRla.isActive"
+            [class.hover:bg-white/5]="!mRla.isActive"
           >
             <span class="inline-flex items-center gap-2.5">
               @if (mRla.isActive) {
@@ -94,8 +96,8 @@
             </span>
             <mat-icon
               class="!text-[18px] !w-[18px] !h-[18px]"
-              [class.text-[#17191C]]="mRla.isActive"
-              [class.text-[#73777E]]="!mRla.isActive"
+              [class.text-[#FFC400]]="mRla.isActive"
+              [class.text-[#A7ABB2]]="!mRla.isActive"
               aria-hidden="true"
             >chevron_right</mat-icon>
           </a>
@@ -106,9 +108,9 @@
         <a
           [href]="business.phoneHref"
           (click)="closeMenu()"
-          class="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg bg-[#17191C] text-white text-sm font-semibold hover:bg-[#101317] transition-colors"
+          class="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">call</mat-icon>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#17191C]" aria-hidden="true">call</mat-icon>
           <span>Call Now · {{ business.phoneDisplay }}</span>
         </a>
         <a
@@ -116,9 +118,9 @@
           target="_blank"
           rel="noopener noreferrer"
           (click)="closeMenu()"
-          class="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg border border-[#E8E9EB] text-[#17191C] text-sm font-semibold hover:bg-[#F5F6F7] transition-colors"
+          class="inline-flex items-center justify-center gap-2 w-full px-5 py-3 rounded-lg border border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-colors"
         >
-          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#17191C]" aria-hidden="true">chat</mat-icon>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">chat</mat-icon>
           <span>WhatsApp Us</span>
         </a>
       </div>
