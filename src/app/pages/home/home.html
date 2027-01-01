@@ -1,0 +1,241 @@
+<!-- Section 1: Hero -->
+<section class="bg-white border-b border-[#E8E9EB]">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+      <!-- Left: Editorial Copy -->
+      <div class="lg:col-span-5 flex flex-col justify-center space-y-7 animate-fade-up">
+        <p class="inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.14em] uppercase text-[#73777E]">
+          <span class="inline-block w-6 h-[2px] bg-[#FFC400]" aria-hidden="true"></span>
+          <span>Detailing Divine · Ognaj, Ahmedabad</span>
+        </p>
+
+        <h1 class="font-display text-[36px] sm:text-[44px] lg:text-[52px] font-semibold tracking-[-0.025em] leading-[1.08] text-[#17191C]">
+          Give your car the care it deserves.
+        </h1>
+
+        <p class="text-base sm:text-[17px] leading-relaxed text-[#73777E] max-w-lg">
+          Discover professional car detailing and paint protection film services at Detailing Divine, Ognaj. Get in touch with our team to discuss the right care for your vehicle.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+          <a
+            routerLink="/services"
+            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#17191C] text-white text-sm font-semibold hover:bg-[#101317] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+          >
+            <span>Explore Services</span>
+            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">arrow_forward</mat-icon>
+          </a>
+
+          <a
+            [href]="whatsappHref"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-[#E8E9EB] bg-white text-[#17191C] text-sm font-semibold hover:border-[#17191C] hover:bg-[#F5F6F7] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+          >
+            <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">chat</mat-icon>
+            <span>WhatsApp Us</span>
+          </a>
+        </div>
+
+        <div class="pt-4 border-t border-[#F0F1F3] flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-medium tracking-wider uppercase text-[#73777E]">
+          <span class="text-[#17191C]">Precision</span>
+          <span class="text-[#FFC400]" aria-hidden="true">·</span>
+          <span class="text-[#17191C]">Protection</span>
+          <span class="text-[#FFC400]" aria-hidden="true">·</span>
+          <span class="text-[#17191C]">Care</span>
+        </div>
+      </div>
+
+      <!-- Right: Studio Hero Photograph -->
+      <div class="lg:col-span-7 flex">
+        <div class="relative w-full overflow-hidden rounded-2xl bg-[#101317] aspect-[16/10] lg:aspect-auto lg:min-h-[460px] shadow-sm">
+          <img
+            [src]="business.images.hero"
+            alt="Obsidian black luxury sports coupe inside a modern automotive detailing studio"
+            referrerpolicy="no-referrer"
+            class="w-full h-full object-cover object-center"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 2: Brand Introduction -->
+<section class="bg-[#F5F6F7] border-b border-[#E8E9EB]">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div class="lg:col-span-6 order-2 lg:order-1">
+        <div class="overflow-hidden rounded-2xl bg-[#17191C] aspect-[4/3] shadow-sm">
+          <img
+            [src]="business.images.about"
+            alt="Freshly detailed minimalist luxury car cockpit and leather interior"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+        <app-section-heading
+          eyebrow="Welcome to Detailing Divine"
+          title="More than a clean car. It's care for every detail."
+          description="We help you care for your vehicle with detailing and paint protection solutions. Speak with our team about your car and the service you're looking for."
+        />
+
+        <p class="text-sm sm:text-[15px] leading-relaxed text-[#73777E] max-w-lg">
+          {{ business.company }} · {{ business.branch }}, {{ business.shortLocation }}.
+        </p>
+
+        <div class="pt-2">
+          <a
+            routerLink="/about"
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-[#17191C] text-[#17191C] text-sm font-semibold hover:bg-[#17191C] hover:text-white transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+          >
+            <span>About Detailing Divine</span>
+            <mat-icon class="!text-[17px] !w-[17px] !h-[17px] text-[#FFC400]" aria-hidden="true">arrow_forward</mat-icon>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 3: Services Overview -->
+<section class="bg-white border-b border-[#E8E9EB]">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 lg:mb-14">
+      <app-section-heading
+        eyebrow="What we do"
+        title="Care that goes beyond the surface."
+        description="Get in touch to discuss your vehicle's requirements and available service options."
+      />
+
+      <a
+        routerLink="/services"
+        class="inline-flex items-center gap-2 text-sm font-semibold text-[#17191C] hover:text-[#17191C] border-b-2 border-[#FFC400] pb-1 self-start md:self-auto whitespace-nowrap shrink-0 transition-opacity hover:opacity-80"
+      >
+        <span>View All Services</span>
+        <mat-icon class="!text-[17px] !w-[17px] !h-[17px]" aria-hidden="true">arrow_forward</mat-icon>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+      @for (service of services; track service.id) {
+        <app-service-card [service]="service" variant="overview" />
+      }
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-[#E8E9EB] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+      <p class="text-sm text-[#73777E]">
+        {{ business.serviceDisclaimer }}
+      </p>
+
+      <a
+        routerLink="/services"
+        class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#17191C] text-white text-xs font-semibold tracking-wide hover:bg-[#101317] transition-colors whitespace-nowrap shrink-0"
+      >
+        <span>View All Services</span>
+        <mat-icon class="!text-[16px] !w-4 !h-4 text-[#FFC400]" aria-hidden="true">arrow_forward</mat-icon>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Section 4: Why Choose Detailing Divine -->
+<section class="bg-[#F5F6F7] border-b border-[#E8E9EB]">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <div class="max-w-2xl mb-12 lg:mb-14">
+      <app-section-heading
+        eyebrow="Why Choose Us"
+        title="Your vehicle deserves thoughtful care."
+      />
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
+      @for (item of whyChooseItems; track item.number) {
+        <div class="pt-6 border-t border-[#D6D9DE] space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="font-display text-xs font-semibold tracking-wider text-[#73777E] tabular-nums">
+              {{ item.number }}
+            </span>
+            <mat-icon class="!text-[22px] !w-[22px] !h-[22px] text-[#17191C]" aria-hidden="true">
+              {{ item.icon }}
+            </mat-icon>
+          </div>
+          <h3 class="font-display text-lg font-semibold text-[#17191C] leading-snug">
+            {{ item.title }}
+          </h3>
+          <p class="text-sm leading-relaxed text-[#73777E]">
+            {{ item.description }}
+          </p>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Section 5: Gallery Preview -->
+<section class="bg-white">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <app-section-heading
+        eyebrow="Gallery"
+        title="A closer look at automotive care."
+        description="Explore our collection of automotive and detailing photographs."
+      />
+
+      <a
+        routerLink="/gallery"
+        class="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-[#17191C] text-[#17191C] text-xs font-semibold tracking-wide hover:bg-[#17191C] hover:text-white transition-colors self-start md:self-auto whitespace-nowrap shrink-0"
+      >
+        <span>Explore Gallery</span>
+        <mat-icon class="!text-[16px] !w-4 !h-4 text-[#FFC400]" aria-hidden="true">arrow_forward</mat-icon>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-5">
+      @for (item of galleryPreview; track item.id; let idx = $index) {
+        <a
+          routerLink="/gallery"
+          [queryParams]="{ category: item.category }"
+          class="group relative overflow-hidden rounded-2xl bg-[#17191C] block"
+          [class.lg:col-span-7]="idx === 0 || idx === 3"
+          [class.lg:col-span-5]="idx === 1 || idx === 2"
+          [class.lg:col-span-6]="idx === 4 || idx === 5"
+          [class.aspect-[16/10]]="idx === 0 || idx === 3 || idx >= 4"
+          [class.aspect-[4/3]]="idx === 1 || idx === 2"
+        >
+          <img
+            [src]="item.imageUrl"
+            [alt]="item.alt"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#101317]/75 via-[#101317]/15 to-transparent opacity-90 transition-opacity group-hover:opacity-100"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-5 sm:p-6 flex items-end justify-between gap-4">
+            <div>
+              <p class="text-[11px] font-medium tracking-wider uppercase text-[#FFC400]">
+                {{ item.category }}
+              </p>
+              <p class="mt-1 font-display text-base sm:text-lg font-semibold text-white">
+                {{ item.title }}
+              </p>
+            </div>
+            <mat-icon class="!text-[20px] !w-5 !h-5 text-white shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true">
+              arrow_outward
+            </mat-icon>
+          </div>
+        </a>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Section 6: Contact CTA Banner -->
+<app-cta-banner
+  heading="Let's take care of your car."
+  description="Call or message Detailing Divine to enquire about services or arrange a visit."
+/>

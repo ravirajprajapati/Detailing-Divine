@@ -1,0 +1,166 @@
+<app-page-hero
+  eyebrow="About Detailing Divine"
+  headline="More than a clean car. It's care for every detail."
+  description="Discover Detailing Divine, your local destination for car detailing and paint protection enquiries in Ognaj, Ahmedabad."
+  [imageUrl]="business.images.dentingPainting"
+  imageAlt="Metallic graphite luxury sedan inspected under studio lighting"
+/>
+
+<!-- Section 1: Who We Are -->
+<section class="bg-white border-b border-[#E8E9EB]">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <div class="lg:col-span-6 space-y-6">
+        <app-section-heading
+          eyebrow="Who We Are"
+          title="Welcome to Detailing Divine"
+        />
+
+        <div class="space-y-4 text-base leading-relaxed text-[#73777E] max-w-xl">
+          <p>
+            At Detailing Divine, we believe vehicle care goes beyond a simple wash. We help customers explore car detailing and paint protection solutions based on their vehicle and requirements.
+          </p>
+          <p>
+            Our goal is to make it easier for customers to understand available car care services and connect directly with our Ognaj branch.
+          </p>
+        </div>
+
+        <p class="pt-2 text-xs font-medium tracking-wider uppercase text-[#17191C]">
+          {{ business.company }} · {{ business.branch }}
+        </p>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="overflow-hidden rounded-2xl bg-[#17191C] aspect-[4/3] shadow-sm">
+          <img
+            [src]="business.images.carDetailing"
+            alt="Refined freshly detailed luxury car cabin interior"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 2: Our Approach -->
+<section class="bg-[#F5F6F7] border-b border-[#E8E9EB]">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <div class="max-w-2xl mb-12 lg:mb-14">
+      <app-section-heading
+        eyebrow="Our Approach"
+        title="Precision. Protection. Care."
+        description="A calm, straightforward approach focused on helping you choose suitable care for your car."
+      />
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      @for (pillar of pillars; track pillar.number) {
+        <div class="bg-white border border-[#E8E9EB] rounded-2xl p-8 flex flex-col justify-between gap-6">
+          <div class="flex items-center justify-between">
+            <span class="font-display text-sm font-semibold text-[#17191C] tabular-nums">
+              {{ pillar.number }}
+            </span>
+            <mat-icon class="!text-[24px] !w-6 !h-6 text-[#FFC400]" aria-hidden="true">
+              {{ pillar.icon }}
+            </mat-icon>
+          </div>
+          <div class="space-y-2.5">
+            <h3 class="font-display text-2xl font-semibold text-[#17191C]">
+              {{ pillar.title }}
+            </h3>
+            <p class="text-sm sm:text-[15px] leading-relaxed text-[#73777E]">
+              {{ pillar.description }}
+            </p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Section 3: What We Offer -->
+<section class="bg-white border-b border-[#E8E9EB]">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <app-section-heading
+        eyebrow="What We Offer"
+        title="Six core vehicle care services."
+        description="Select any service below to read more or enquire directly with our branch."
+      />
+
+      <a
+        routerLink="/services"
+        class="inline-flex items-center gap-2 text-sm font-semibold text-[#17191C] border-b-2 border-[#FFC400] pb-1 self-start md:self-auto whitespace-nowrap shrink-0"
+      >
+        <span>Explore Services</span>
+        <mat-icon class="!text-[17px] !w-[17px] !h-[17px]" aria-hidden="true">arrow_forward</mat-icon>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      @for (service of services; track service.id) {
+        <app-service-card [service]="service" variant="compact" />
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Section 4: Visit Our Branch -->
+<section class="bg-[#F5F6F7]">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+    <div class="bg-white border border-[#E8E9EB] rounded-2xl p-8 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <app-section-heading
+          eyebrow="Visit Our Branch"
+          title="Find us in Ognaj, Ahmedabad."
+        />
+
+        <div class="space-y-3 pt-2 text-sm sm:text-base text-[#73777E]">
+          <p class="flex items-start gap-3">
+            <mat-icon class="!text-[20px] !w-5 !h-5 text-[#FFC400] shrink-0 mt-0.5" aria-hidden="true">location_on</mat-icon>
+            <span>{{ business.fullAddress }}</span>
+          </p>
+          <p class="flex items-center gap-3">
+            <mat-icon class="!text-[20px] !w-5 !h-5 text-[#FFC400] shrink-0" aria-hidden="true">call</mat-icon>
+            <a [href]="business.phoneHref" class="text-[#17191C] font-medium hover:underline tabular-nums">
+              {{ business.phoneDisplay }}
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3">
+        <a
+          routerLink="/contact"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#17191C] text-white text-sm font-semibold hover:bg-[#101317] transition-colors whitespace-nowrap"
+        >
+          <span>Get in Touch</span>
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">arrow_forward</mat-icon>
+        </a>
+
+        <a
+          [href]="whatsappHref"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors whitespace-nowrap"
+        >
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">chat</mat-icon>
+          <span>WhatsApp Us</span>
+        </a>
+
+        <a
+          [href]="business.mapsDirectionsUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-[#E8E9EB] bg-white text-[#17191C] text-sm font-semibold hover:border-[#17191C] transition-colors whitespace-nowrap"
+        >
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">directions</mat-icon>
+          <span>Get Directions</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

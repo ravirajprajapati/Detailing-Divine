@@ -1,0 +1,179 @@
+<app-page-hero
+  eyebrow="Our Gallery"
+  headline="Details worth looking at."
+  description="Explore automotive photographs and detailing-related visuals from Detailing Divine."
+/>
+
+<section class="bg-white">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-16 lg:py-20">
+    <!-- Category Filter Bar -->
+    <div
+      role="tablist"
+      aria-label="Gallery categories"
+      class="flex flex-wrap items-center gap-2 pb-10 border-b border-[#E8E9EB]"
+    >
+      @for (category of categories; track category) {
+        <button
+          type="button"
+          role="tab"
+          [attr.aria-selected]="activeCategory() === category"
+          (click)="selectCategory(category)"
+          class="px-4 py-2.5 rounded-lg text-xs sm:text-sm font-medium transition-all duration-200 whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+          [class.bg-[#17191C]]="activeCategory() === category"
+          [class.text-white]="activeCategory() === category"
+          [class.bg-[#F5F6F7]]="activeCategory() !== category"
+          [class.text-[#73777E]]="activeCategory() !== category"
+          [class.hover:text-[#17191C]]="activeCategory() !== category"
+        >
+          {{ category }}
+        </button>
+      }
+    </div>
+
+    <!-- Masonry / Editorial Grid -->
+    @if (filteredItems().length > 0) {
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 animate-fade-up">
+        @for (item of filteredItems(); track item.id; let idx = $index) {
+          <button
+            type="button"
+            (click)="openLightbox(idx)"
+            [attr.aria-label]="'View ' + item.title + ' in full size'"
+            class="group relative overflow-hidden rounded-2xl bg-[#17191C] text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+            [class.lg:col-span-7]="filteredItems().length > 2 && (idx === 0 || idx === 3 || idx === 4)"
+            [class.lg:col-span-5]="filteredItems().length > 2 && (idx === 1 || idx === 2 || idx === 5)"
+            [class.lg:col-span-6]="filteredItems().length <= 2"
+            [class.aspect-[16/10]]="filteredItems().length <= 2 || idx === 0 || idx === 4"
+            [class.aspect-[4/3]]="filteredItems().length > 2 && idx !== 0 && idx !== 4"
+          >
+            <img
+              [src]="item.imageUrl"
+              [alt]="item.alt"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#101317]/80 via-[#101317]/15 to-transparent opacity-85 group-hover:opacity-100 transition-opacity duration-200"></div>
+
+            <div class="absolute bottom-0 left-0 right-0 p-5 sm:p-6 flex items-end justify-between gap-4">
+              <div>
+                <p class="text-[11px] font-semibold tracking-wider uppercase text-[#FFC400]">
+                  {{ item.category }}
+                </p>
+                <p class="mt-1 font-display text-base sm:text-lg font-semibold text-white">
+                  {{ item.title }}
+                </p>
+              </div>
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/15 text-white backdrop-blur-sm group-hover:bg-[#FFC400] group-hover:text-[#17191C] transition-colors shrink-0">
+                <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">zoom_in</mat-icon>
+              </span>
+            </div>
+          </button>
+        }
+      </div>
+    } @else {
+      <div class="mt-10 py-16 text-center rounded-2xl bg-[#F5F6F7] border border-[#E8E9EB]">
+        <mat-icon class="!text-[32px] !w-8 !h-8 text-[#73777E]" aria-hidden="true">photo_library</mat-icon>
+        <p class="mt-3 font-display text-lg font-semibold text-[#17191C]">
+          No photographs in this category yet
+        </p>
+        <p class="mt-1 text-sm text-[#73777E]">
+          Select another category to continue exploring our automotive gallery.
+        </p>
+        <button
+          type="button"
+          (click)="selectCategory('All')"
+          class="mt-5 px-5 py-2.5 rounded-lg bg-[#17191C] text-white text-xs font-semibold hover:bg-[#101317] transition-colors"
+        >
+          Show All Photographs
+        </button>
+      </div>
+    }
+
+    <p class="mt-10 pt-6 border-t border-[#E8E9EB] text-xs sm:text-sm text-[#73777E]">
+      Illustrative automotive detailing visuals shown alongside our service showcase. Contact our Ognaj branch directly for details about your specific vehicle.
+    </p>
+  </div>
+</section>
+
+<!-- Lightbox Modal -->
+@if (activeItem(); as current) {
+  <div
+    role="dialog"
+    aria-modal="true"
+    [attr.aria-label]="current.title"
+    class="fixed inset-0 z-50 flex items-center justify-center bg-[#101317]/95 p-4 sm:p-8"
+  >
+    <button
+      type="button"
+      (click)="closeLightbox()"
+      aria-label="Close image viewer"
+      class="absolute inset-0 w-full h-full cursor-default"
+      tabindex="-1"
+    ></button>
+
+    <div class="relative z-10 w-full max-w-5xl animate-lightbox flex flex-col gap-4">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-4 text-white">
+        <div class="min-w-0">
+          <p class="text-[11px] font-semibold tracking-wider uppercase text-[#FFC400]">
+            {{ current.category }}
+          </p>
+          <h2 class="font-display text-lg sm:text-xl font-semibold truncate">
+            {{ current.title }}
+          </h2>
+        </div>
+
+        <div class="flex items-center gap-3 shrink-0">
+          @if (activeIndex() !== null) {
+            <span class="text-xs font-medium text-[#A7ABB2] tabular-nums">
+              {{ (activeIndex() ?? 0) + 1 }} / {{ filteredItems().length }}
+            </span>
+          }
+          <button
+            type="button"
+            (click)="closeLightbox()"
+            aria-label="Close lightbox"
+            class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 text-white hover:bg-[#FFC400] hover:text-[#17191C] transition-colors"
+          >
+            <mat-icon aria-hidden="true">close</mat-icon>
+          </button>
+        </div>
+      </div>
+
+      <!-- Image Stage -->
+      <div class="relative bg-[#17191C] rounded-2xl overflow-hidden max-h-[72vh] flex items-center justify-center">
+        <img
+          [src]="current.imageUrl"
+          [alt]="current.alt"
+          referrerpolicy="no-referrer"
+          class="w-full h-full max-h-[72vh] object-contain"
+        />
+
+        @if (filteredItems().length > 1) {
+          <button
+            type="button"
+            (click)="showPrev()"
+            aria-label="Previous image"
+            class="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#101317]/80 text-white hover:bg-[#FFC400] hover:text-[#17191C] transition-colors"
+          >
+            <mat-icon aria-hidden="true">chevron_left</mat-icon>
+          </button>
+
+          <button
+            type="button"
+            (click)="showNext()"
+            aria-label="Next image"
+            class="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#101317]/80 text-white hover:bg-[#FFC400] hover:text-[#17191C] transition-colors"
+          >
+            <mat-icon aria-hidden="true">chevron_right</mat-icon>
+          </button>
+        }
+      </div>
+    </div>
+  </div>
+}
+
+<app-cta-banner
+  heading="Ready to discuss your car?"
+  description="Call or message our Ognaj branch to enquire about detailing and paint protection services."
+/>

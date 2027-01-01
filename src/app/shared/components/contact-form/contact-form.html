@@ -1,0 +1,202 @@
+<div class="bg-white border border-[#E8E9EB] rounded-2xl p-6 sm:p-8 lg:p-10 shadow-sm">
+  <div class="space-y-2 mb-7">
+    <h2 class="font-display text-2xl sm:text-[26px] font-semibold text-[#17191C] tracking-tight">
+      Send us an enquiry.
+    </h2>
+    <p class="text-sm sm:text-[15px] leading-relaxed text-[#73777E]">
+      Share a few details about your vehicle and the service you're interested in. Our team can discuss your requirements.
+    </p>
+  </div>
+
+  @if (submittedResult(); as result) {
+    <div
+      role="status"
+      aria-live="polite"
+      class="rounded-xl bg-[#F5F6F7] border border-[#E8E9EB] p-6 space-y-4"
+    >
+      <div class="flex items-start gap-3">
+        <mat-icon class="!text-[22px] !w-[22px] !h-[22px] text-[#17191C] shrink-0 mt-0.5" aria-hidden="true">check_circle</mat-icon>
+        <div class="space-y-1">
+          <h3 class="font-display text-lg font-semibold text-[#17191C]">
+            Your WhatsApp enquiry is ready
+          </h3>
+          <p class="text-sm leading-relaxed text-[#73777E]">
+            Direct online form storage is not connected yet, so we prepared your details for WhatsApp and opened a chat window. Click below if it did not open automatically.
+          </p>
+        </div>
+      </div>
+
+      <pre class="whitespace-pre-wrap font-body text-xs sm:text-sm leading-relaxed text-[#17191C] bg-white border border-[#E8E9EB] rounded-lg p-4">{{ result.preparedMessage }}</pre>
+
+      <div class="flex flex-col sm:flex-row gap-3 pt-1">
+        <a
+          [href]="result.whatsappUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#FFC400] text-[#17191C] text-sm font-semibold hover:bg-[#FFD033] transition-colors"
+        >
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">chat</mat-icon>
+          <span>Open WhatsApp Chat</span>
+        </a>
+        <button
+          type="button"
+          (click)="resetForm()"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg border border-[#E8E9EB] bg-white text-[#17191C] text-sm font-semibold hover:bg-[#F5F6F7] transition-colors"
+        >
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px]" aria-hidden="true">refresh</mat-icon>
+          <span>New Enquiry</span>
+        </button>
+      </div>
+    </div>
+  } @else {
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" novalidate class="space-y-5">
+      @if (submitError()) {
+        <div
+          role="alert"
+          class="flex items-start gap-2.5 p-4 rounded-lg bg-red-50 border border-red-200 text-sm text-red-800"
+        >
+          <mat-icon class="!text-[18px] !w-[18px] !h-[18px] shrink-0 mt-0.5" aria-hidden="true">error_outline</mat-icon>
+          <span>{{ submitError() }}</span>
+        </div>
+      }
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <!-- Full Name -->
+        <div>
+          <label for="fullName" class="block text-sm font-medium text-[#17191C] mb-1.5">
+            Full Name <span class="text-[#73777E]" aria-hidden="true">*</span>
+          </label>
+          <input
+            id="fullName"
+            type="text"
+            formControlName="fullName"
+            autocomplete="name"
+            placeholder="Your full name"
+            [attr.aria-invalid]="hasError('fullName')"
+            aria-describedby="fullName-error"
+            class="w-full px-4 py-3 rounded-lg border bg-white text-sm text-[#17191C] placeholder:text-[#9CA0A6] focus:outline-none focus:border-[#17191C] focus:ring-2 focus:ring-[#FFC400]/40 transition-colors"
+            [class.border-red-500]="hasError('fullName')"
+            [class.border-[#E8E9EB]]="!hasError('fullName')"
+          />
+          @if (hasError('fullName', 'required')) {
+            <p id="fullName-error" class="mt-1.5 text-xs text-red-700">
+              Please enter your full name.
+            </p>
+          } @else if (hasError('fullName', 'minlength')) {
+            <p id="fullName-error" class="mt-1.5 text-xs text-red-700">
+              Name must be at least 2 characters.
+            </p>
+          }
+        </div>
+
+        <!-- Mobile Number -->
+        <div>
+          <label for="mobileNumber" class="block text-sm font-medium text-[#17191C] mb-1.5">
+            Mobile Number <span class="text-[#73777E]" aria-hidden="true">*</span>
+          </label>
+          <input
+            id="mobileNumber"
+            type="tel"
+            formControlName="mobileNumber"
+            autocomplete="tel"
+            inputmode="tel"
+            placeholder="+91 98765 43210"
+            [attr.aria-invalid]="hasError('mobileNumber')"
+            aria-describedby="mobileNumber-error"
+            class="w-full px-4 py-3 rounded-lg border bg-white text-sm text-[#17191C] placeholder:text-[#9CA0A6] tabular-nums focus:outline-none focus:border-[#17191C] focus:ring-2 focus:ring-[#FFC400]/40 transition-colors"
+            [class.border-red-500]="hasError('mobileNumber')"
+            [class.border-[#E8E9EB]]="!hasError('mobileNumber')"
+          />
+          @if (hasError('mobileNumber', 'required')) {
+            <p id="mobileNumber-error" class="mt-1.5 text-xs text-red-700">
+              Please enter your mobile number.
+            </p>
+          } @else if (hasError('mobileNumber', 'pattern')) {
+            <p id="mobileNumber-error" class="mt-1.5 text-xs text-red-700">
+              Please enter a valid 10–13 digit mobile number.
+            </p>
+          }
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <!-- Vehicle Make & Model -->
+        <div>
+          <label for="vehicleModel" class="block text-sm font-medium text-[#17191C] mb-1.5">
+            Vehicle Make &amp; Model
+            <span class="text-xs font-normal text-[#73777E] ml-1">(Optional)</span>
+          </label>
+          <input
+            id="vehicleModel"
+            type="text"
+            formControlName="vehicleModel"
+            placeholder="e.g. Honda City, BMW X5"
+            class="w-full px-4 py-3 rounded-lg border border-[#E8E9EB] bg-white text-sm text-[#17191C] placeholder:text-[#9CA0A6] focus:outline-none focus:border-[#17191C] focus:ring-2 focus:ring-[#FFC400]/40 transition-colors"
+          />
+        </div>
+
+        <!-- Select Service -->
+        <div>
+          <label for="service" class="block text-sm font-medium text-[#17191C] mb-1.5">
+            Select Service <span class="text-[#73777E]" aria-hidden="true">*</span>
+          </label>
+          <select
+            id="service"
+            formControlName="service"
+            [attr.aria-invalid]="hasError('service')"
+            aria-describedby="service-error"
+            class="w-full px-4 py-3 rounded-lg border bg-white text-sm text-[#17191C] focus:outline-none focus:border-[#17191C] focus:ring-2 focus:ring-[#FFC400]/40 transition-colors"
+            [class.border-red-500]="hasError('service')"
+            [class.border-[#E8E9EB]]="!hasError('service')"
+          >
+            <option value="" disabled>Choose a service</option>
+            @for (option of serviceOptions; track option) {
+              <option [value]="option">{{ option }}</option>
+            }
+          </select>
+          @if (hasError('service', 'required')) {
+            <p id="service-error" class="mt-1.5 text-xs text-red-700">
+              Please select a service.
+            </p>
+          }
+        </div>
+      </div>
+
+      <!-- Message -->
+      <div>
+        <label for="message" class="block text-sm font-medium text-[#17191C] mb-1.5">
+          Message
+          <span class="text-xs font-normal text-[#73777E] ml-1">(Optional)</span>
+        </label>
+        <textarea
+          id="message"
+          rows="4"
+          formControlName="message"
+          placeholder="Tell us about your vehicle or the service you would like to discuss."
+          class="w-full px-4 py-3 rounded-lg border border-[#E8E9EB] bg-white text-sm text-[#17191C] placeholder:text-[#9CA0A6] focus:outline-none focus:border-[#17191C] focus:ring-2 focus:ring-[#FFC400]/40 transition-colors resize-y"
+        ></textarea>
+      </div>
+
+      <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <button
+          type="submit"
+          [disabled]="submitting()"
+          class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#17191C] text-white text-sm font-semibold hover:bg-[#101317] disabled:opacity-60 transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFC400]"
+        >
+          @if (submitting()) {
+            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] animate-spin text-[#FFC400]" aria-hidden="true">progress_activity</mat-icon>
+            <span>Preparing Enquiry...</span>
+          } @else {
+            <mat-icon class="!text-[18px] !w-[18px] !h-[18px] text-[#FFC400]" aria-hidden="true">send</mat-icon>
+            <span>Send Enquiry</span>
+          }
+        </button>
+
+        <p class="text-xs text-[#73777E] leading-snug sm:text-right">
+          Opens WhatsApp with your filled enquiry<br class="hidden sm:inline" />
+          to {{ business.phoneDisplay }}.
+        </p>
+      </div>
+    </form>
+  }
+</div>
