@@ -24,6 +24,7 @@ interface NavLink {
   templateUrl: './header.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
+    class: 'sticky top-0 z-40 block w-full',
     '(window:scroll)': 'onWindowScroll()',
     '(document:keydown.escape)': 'closeMenu()',
   },

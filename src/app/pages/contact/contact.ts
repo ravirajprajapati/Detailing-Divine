@@ -41,7 +41,7 @@ export class Contact implements OnInit {
 
   constructor() {
     this.seo.updatePageMeta({
-      title: 'Contact Detailing Divine | Ognaj, Ahmedabad',
+      title: 'Contact Detailing Divine | Gota, Ahmedabad',
       description:
         'Call, WhatsApp, or visit Detailing Divine at Shantipushp Greens, New Science City Road, Ognaj, Ahmedabad for car detailing and PPF enquiries.',
       path: '/contact',

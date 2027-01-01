@@ -3,6 +3,7 @@ export interface DetailingService {
   readonly number: string;
   readonly title: string;
   readonly shortTitle: string;
+  readonly subtitle: string;
   readonly shortDescription: string;
   readonly detailedDescription: string;
   readonly ctaLabel: string;

@@ -35,7 +35,7 @@ export class Services implements AfterViewInit {
     this.seo.updatePageMeta({
       title: 'Car Detailing, PPF & Coating Services in Ahmedabad | Detailing Divine',
       description:
-        'Explore vehicle washing, diamond coating, paint protection film (PPF), car detailing, denting & painting, and Borophene coating at Detailing Divine, Ognaj, Ahmedabad.',
+        'Explore vehicle washing, diamond coating, paint protection film (PPF), car detailing, denting & painting, and Borophene coating at Detailing Divine, Gota, Ahmedabad.',
       path: '/services',
     });
   }

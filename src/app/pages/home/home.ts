@@ -31,9 +31,9 @@ export class Home {
 
   constructor() {
     this.seo.updatePageMeta({
-      title: 'Detailing Divine | Car Detailing & PPF in Ognaj, Ahmedabad',
+      title: 'Detailing Divine | Car Detailing & PPF in Gota, Ahmedabad',
       description:
-        'Discover car detailing, paint protection film (PPF), diamond coating, borophene coating, washing, and denting & painting at Detailing Divine, Ognaj, Ahmedabad.',
+        'Discover car detailing, paint protection film (PPF), diamond coating, borophene coating, washing, and denting & painting at Detailing Divine, Gota, Ahmedabad.',
       path: '/',
     });
   }

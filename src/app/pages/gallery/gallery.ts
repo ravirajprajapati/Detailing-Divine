@@ -60,7 +60,7 @@ export class Gallery {
     this.seo.updatePageMeta({
       title: 'Our Automotive Gallery | Detailing Divine Ahmedabad',
       description:
-        'Explore automotive detailing, washing, diamond coating, paint protection film (PPF), and interior care photographs from Detailing Divine, Ognaj, Ahmedabad.',
+        'Explore automotive detailing, washing, diamond coating, paint protection film (PPF), and interior care photographs from Detailing Divine, Gota, Ahmedabad.',
       path: '/gallery',
     });
 

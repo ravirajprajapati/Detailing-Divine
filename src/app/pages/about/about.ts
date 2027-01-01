@@ -31,7 +31,7 @@ export class About {
     this.seo.updatePageMeta({
       title: 'About Detailing Divine | Gota Branch, Ahmedabad',
       description:
-        'Learn about Detailing Divine, Gota Branch in Ognaj, Ahmedabad — your local destination for car detailing and paint protection enquiries.',
+        'Learn about Detailing Divine, Gota Branch in Ahmedabad — your local destination for car detailing and paint protection enquiries.',
       path: '/about',
     });
   }

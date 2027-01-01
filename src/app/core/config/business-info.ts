@@ -58,7 +58,7 @@ export const BUSINESS_INFO: BusinessInfo = {
   addressLine2: 'New Science City Rd, Vasant Nagar, Ognaj',
   cityStatePin: 'Ahmedabad, Gujarat 380060',
   fullAddress: FULL_ADDRESS,
-  shortLocation: 'Ognaj, Ahmedabad',
+  shortLocation: 'Gota, Ahmedabad',
   plusCode: '4G3F+25 Ahmedabad, Gujarat',
   websiteUrl: 'https://detailingdivinegota.pages.dev',
   instagramUrl: 'https://www.instagram.com/detailing_divine_gota/',
@@ -66,9 +66,9 @@ export const BUSINESS_INFO: BusinessInfo = {
   tagline: 'Precision. Protection. Care.',
   secondaryMessage: 'Give your car the care it deserves.',
   description:
-    'Detailing Divine is your local destination for car detailing and paint protection enquiries in Ognaj, Ahmedabad. We help customers explore vehicle washing, diamond coating, paint protection film, car detailing, denting and painting, and Borophene coating services.',
+    'Detailing Divine is your local destination for car detailing and paint protection enquiries in Gota, Ahmedabad. We help customers explore vehicle washing, diamond coating, paint protection film, car detailing, denting and painting, and Borophene coating services.',
   serviceDisclaimer:
-    'For service availability, packages and pricing, please contact the Ognaj branch directly.',
+    'For service availability, packages and pricing, please contact the Gota branch directly.',
   copyrightYear: 2027,
   mapsPlaceQuery: MAPS_PLACE_QUERY,
   mapsSearchUrl: `https://www.google.com/maps/search/?api=1&query=${ENCODED_PLACE_QUERY}`,

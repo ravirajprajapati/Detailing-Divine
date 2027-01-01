@@ -11,6 +11,7 @@ export const DETAILING_SERVICES: readonly DetailingService[] = [
     number: '01',
     title: 'Washing',
     shortTitle: 'Washing',
+    subtitle: 'Thorough & safe exterior cleaning',
     shortDescription: 'Get in touch to enquire about vehicle washing services.',
     detailedDescription:
       'Get in touch with our team to enquire about vehicle washing services and available options for your car.',
@@ -27,6 +28,7 @@ export const DETAILING_SERVICES: readonly DetailingService[] = [
     number: '02',
     title: 'Diamond Coating',
     shortTitle: 'Diamond Coating',
+    subtitle: 'High-gloss, long-lasting protection',
     shortDescription:
       'Ask our team about diamond coating options for your vehicle.',
     detailedDescription:
@@ -44,6 +46,7 @@ export const DETAILING_SERVICES: readonly DetailingService[] = [
     number: '03',
     title: 'Paint Protection Film (PPF)',
     shortTitle: 'PPF',
+    subtitle: 'Ultimate paint protection from scratches & chips',
     shortDescription:
       "Enquire about PPF solutions for your vehicle's exterior.",
     detailedDescription:
@@ -61,6 +64,7 @@ export const DETAILING_SERVICES: readonly DetailingService[] = [
     number: '04',
     title: 'Car Detailing',
     shortTitle: 'Car Detailing',
+    subtitle: 'Deep cleaning for a fresh & new feel',
     shortDescription: 'Speak with us about detailing services for your car.',
     detailedDescription:
       'Speak with our team about detailing services and available options for your vehicle.',
@@ -77,6 +81,7 @@ export const DETAILING_SERVICES: readonly DetailingService[] = [
     number: '05',
     title: 'Denting & Painting',
     shortTitle: 'Denting & Painting',
+    subtitle: 'Expert dent repair & flawless paint finish',
     shortDescription:
       'Contact us to discuss denting and painting requirements.',
     detailedDescription:
@@ -94,6 +99,7 @@ export const DETAILING_SERVICES: readonly DetailingService[] = [
     number: '06',
     title: 'Borophene Coating',
     shortTitle: 'Borophene Coating',
+    subtitle: 'Advanced, durable & hydrophobic protection',
     shortDescription: 'Ask our team for details about Borophene coating.',
     detailedDescription:
       'Ask our team for details about Borophene coating options and suitability for your vehicle.',
@@ -157,7 +163,7 @@ export const WHY_CHOOSE_ITEMS: readonly WhyChooseItem[] = [
     number: '04',
     title: 'Direct Customer Assistance',
     description:
-      'Speak directly with our Ognaj, Ahmedabad branch by phone or WhatsApp for clear guidance.',
+      'Speak directly with our Gota, Ahmedabad branch by phone or WhatsApp for clear guidance.',
     icon: 'support_agent',
   },
 ];
