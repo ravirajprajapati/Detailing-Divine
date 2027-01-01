@@ -75,14 +75,14 @@ export const BUSINESS_INFO: BusinessInfo = {
   mapsDirectionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${ENCODED_PLACE_QUERY}`,
   mapsFallbackEmbedUrl: `https://maps.google.com/maps?q=${ENCODED_PLACE_QUERY}&t=&z=17&ie=UTF8&iwloc=&output=embed`,
   images: {
-    hero: '/assets/images/hero_luxury_car_1798784029887.jpg',
-    about: '/assets/images/service_car_detailing_1798784031747.jpg',
-    washing: '/assets/images/service_washing_1798784031617.jpg',
-    diamondCoating: '/assets/images/service_diamond_coating_1798784032015.jpg',
-    ppf: '/assets/images/service_ppf_1798784032015.jpg',
-    carDetailing: '/assets/images/service_car_detailing_1798784031747.jpg',
-    dentingPainting: '/assets/images/service_paint_finish_1798784032521.jpg',
-    boropheneCoating: '/assets/images/hero_luxury_car_1798784029887.jpg',
+    hero: '/assets/images/hero_luxury_car_1798784029887.webp',
+    about: '/assets/images/service_car_detailing_1798784031747.webp',
+    washing: '/assets/images/service_washing_1798784031617.webp',
+    diamondCoating: '/assets/images/service_diamond_coating_1798784032015.webp',
+    ppf: '/assets/images/service_ppf_1798784032015.webp',
+    carDetailing: '/assets/images/service_car_detailing_1798784031747.webp',
+    dentingPainting: '/assets/images/service_paint_finish_1798784032521.webp',
+    boropheneCoating: '/assets/images/hero_luxury_car_1798784029887.webp',
   },
 };
 

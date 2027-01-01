@@ -27,7 +27,12 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
               <div class="relative overflow-hidden rounded-2xl bg-[#17191C] aspect-[16/10] shadow-sm">
                 <img
                   [src]="imageUrl()"
+                  width="960"
+                  height="717"
                   [alt]="imageAlt()"
+                  loading="eager"
+                  decoding="async"
+                  fetchpriority="high"
                   referrerpolicy="no-referrer"
                   class="w-full h-full object-cover"
                 />

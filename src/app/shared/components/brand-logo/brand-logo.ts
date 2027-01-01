@@ -5,10 +5,11 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
   template: `
     <span class="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0">
       <img
-        src="/assets/aistudio/detailing-devine-logo_384609b0.png"
+        src="/assets/aistudio/detailing-devine-logo_384609b0.webp"
         alt="Detailing Divine logo"
         width="40"
         height="40"
+        decoding="async"
         referrerpolicy="no-referrer"
         class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg object-contain bg-black shrink-0"
         [class.ring-1]="surface() === 'dark'"

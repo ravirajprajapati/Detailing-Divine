@@ -10,8 +10,11 @@ import { Contact } from '../../../core/services/contact';
     <section class="relative overflow-hidden bg-[#101317] text-white">
       <img
         [src]="imageUrl()"
+        width="1200"
+        height="670"
         [alt]="imageAlt()"
         loading="lazy"
+        decoding="async"
         referrerpolicy="no-referrer"
         class="absolute inset-0 w-full h-full object-cover opacity-35"
       />

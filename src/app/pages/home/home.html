@@ -50,8 +50,15 @@
       <div class="lg:col-span-7 flex">
         <div class="relative w-full overflow-hidden rounded-2xl bg-[#101317] aspect-[16/10] lg:aspect-auto lg:min-h-[460px] shadow-sm">
           <img
-            src="/assets/aistudio/hero_luxury_car_1798784029887_e62bd0ac.jpg"
+            src="/assets/aistudio/hero_luxury_car_1798784029887_e62bd0ac.webp"
+            srcset="/assets/aistudio/hero_luxury_car_1798784029887_e62bd0ac-768.webp 768w, /assets/aistudio/hero_luxury_car_1798784029887_e62bd0ac.webp 1280w"
+            sizes="(max-width: 1023px) 100vw, 58vw"
+            width="1280"
+            height="714"
             alt="White car inside the Detailing Divine Gota studio under hexagonal LED lighting"
+            loading="eager"
+            decoding="sync"
+            fetchpriority="high"
             referrerpolicy="no-referrer"
             class="w-full h-full object-cover object-[52%_center] contrast-[1.03] saturate-[0.9] brightness-[0.99]"
           />
@@ -73,8 +80,11 @@
         <div class="overflow-hidden rounded-2xl bg-[#17191C] aspect-[4/3] shadow-sm">
           <img
             [src]="business.images.about"
+            width="960"
+            height="717"
             alt="Freshly detailed minimalist luxury car cockpit and leather interior"
             loading="lazy"
+            decoding="async"
             referrerpolicy="no-referrer"
             class="w-full h-full object-cover"
           />
@@ -211,8 +221,11 @@
         >
           <img
             [src]="item.imageUrl"
+            width="960"
+            height="717"
             [alt]="item.alt"
             loading="lazy"
+            decoding="async"
             referrerpolicy="no-referrer"
             class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
           />
