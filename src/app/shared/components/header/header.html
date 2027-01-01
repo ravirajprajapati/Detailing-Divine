@@ -26,15 +26,13 @@
           #rla="routerLinkActive"
           [routerLinkActiveOptions]="{ exact: link.exact }"
           [attr.aria-current]="rla.isActive ? 'page' : null"
-          class="relative py-2 text-sm border-b-2 transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFC400]"
+          class="nav-link-underline py-2 text-sm transition-colors duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFC400]"
+          [class.nav-link-active]="rla.isActive"
           [class.text-white]="rla.isActive"
           [class.font-semibold]="rla.isActive"
-          [class.border-[#FFC400]]="rla.isActive"
           [class.text-white/80]="!rla.isActive"
           [class.font-medium]="!rla.isActive"
-          [class.border-transparent]="!rla.isActive"
           [class.hover:text-[#FFC400]]="!rla.isActive"
-          [class.hover:border-white/20]="!rla.isActive"
         >
           {{ link.label }}
         </a>
